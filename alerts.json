@@ -1,0 +1,13 @@
+{
+  "updated_at": "2026-12-23T00:00:00+00:00",
+  "districts": [
+    { "id": "odesa", "alert_active": false },
+    { "id": "izmail", "alert_active": false },
+    { "id": "reni", "alert_active": false },
+    { "id": "bilhorod", "alert_active": false },
+    { "id": "bolhrad", "alert_active": false },
+    { "id": "podilsk", "alert_active": false },
+    { "id": "berezivka", "alert_active": false },
+    { "id": "chornomorsk", "alert_active": false }
+  ]
+}
